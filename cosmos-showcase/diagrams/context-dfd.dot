@@ -1,0 +1,9 @@
+digraph G {
+ graph [rankdir=LR,bgcolor="white",pad=.4,nodesep=.7,ranksep=1.1,fontname="Microsoft JhengHei",label="環境資料流程圖  Context DFD",labelloc=t,fontsize=24];
+ node [fontname="Microsoft JhengHei",fontsize=16,style="filled",fillcolor="#f4f7f5",color="#435a50",penwidth=1.5,margin=".22,.14"]; edge [fontname="Microsoft JhengHei",fontsize=13,color="#536c60",fontcolor="#263c32",arrowsize=.8];
+ member [shape=box,label="系學會成員\n（本屆、上屆）"]; visitor [shape=box,label="一般使用者\n（系員、下一屆幹部）"]; app [shape=oval,fillcolor="#e7f3d5",label="0\n系學會協作與交接平台"]; auth [shape=box,label="Supabase\n帳號驗證服務"]; drive [shape=box,label="Google Drive"];
+ visitor -> app [label="活動、公告、交接查詢"]; app -> visitor [label="活動、公告、交接內容"];
+ member -> app [label="登入資料、活動、公告、交接內容"]; app -> member [label="登入及操作結果、查詢內容"];
+ app -> auth [label="登入驗證請求"]; auth -> app [label="驗證結果"];
+ member -> drive [label="透過平台連結開啟文件"];
+}

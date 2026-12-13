@@ -1,0 +1,17 @@
+#agrid{display:none}
+.page-hero .kicker .eyebrow:nth-child(2),.page-hero .zh-tag{display:none}
+#handoff-app{margin-bottom:6rem;scroll-margin-top:7rem}
+.handoff-head,.handoff-toolbar,.handoff-foot{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.handoff-head{margin-bottom:1.4rem}.handoff-head h2{font:700 clamp(2rem,4vw,3.5rem) var(--zh);letter-spacing:.02em}.handoff-head span,.handoff-foot span{font-size:.8rem;color:var(--mute)}
+.handoff-scopes{display:flex;gap:.5rem;overflow-x:auto;padding:.2rem 0 1.4rem;scrollbar-width:thin}
+.handoff-scopes button,.handoff-actions button,.handoff-foot button,.handoff-form-actions button,.handoff-remove{font:inherit;color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:999px;padding:.65rem 1rem;white-space:nowrap;cursor:pointer}
+.handoff-scopes button.on,.handoff-actions button.on{background:var(--acc);border-color:var(--acc);color:#111}
+.handoff-panel{border-radius:24px;padding:clamp(1.25rem,3vw,2.5rem)}
+.handoff-toolbar{align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:1.4rem}.handoff-toolbar h3{font:700 clamp(1.5rem,3vw,2.5rem) var(--zh)}
+.handoff-actions{display:flex;gap:.5rem;flex-wrap:wrap}.handoff-empty{min-height:18rem;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.5rem}.handoff-empty p{font:700 1.5rem var(--zh)}.handoff-empty span{color:var(--mute)}
+.handoff-note{margin:1.5rem 0;padding:2rem;min-height:13rem;background:#e9e4be;color:#202018;border-radius:3px;font-size:1rem;line-height:1.9;white-space:normal;overflow-wrap:anywhere}
+.handoff-timeline{list-style:none;padding:1.5rem 0}.handoff-timeline li{display:grid;grid-template-columns:minmax(8rem,22%) 1fr;gap:1.5rem;padding:1.3rem 0;border-bottom:1px solid var(--line)}.handoff-timeline time{color:var(--acc)}.handoff-timeline strong{font-size:1.1rem}.handoff-timeline p{color:var(--mute);line-height:1.7;margin-top:.5rem;overflow-wrap:anywhere}
+.handoff-foot{border-top:1px solid var(--line);padding-top:1.2rem}.handoff-foot button:hover,.handoff-scopes button:hover,.handoff-actions button:hover{border-color:var(--acc)}
+#handoff-form{padding:1.5rem 0;display:grid;gap:1rem}#handoff-form label{display:grid;gap:.5rem;font-size:.85rem;color:var(--mute)}#handoff-form textarea,#handoff-form input{width:100%;font:inherit;color:var(--fg);background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:.8rem;resize:vertical}#handoff-form textarea:focus,#handoff-form input:focus{outline:2px solid var(--acc);outline-offset:2px}
+.handoff-save{justify-self:start;background:var(--acc);border:0;border-radius:999px;padding:.8rem 1.25rem;font:700 .9rem var(--zh);cursor:pointer;color:#111}.handoff-row{display:grid;grid-template-columns:1fr 1.2fr 2fr auto;align-items:end;gap:.8rem;padding:1rem 0;border-bottom:1px solid var(--line)}.handoff-form-actions{display:flex;justify-content:space-between;gap:1rem}
+@media(max-width:900px){.handoff-head,.handoff-toolbar,.handoff-foot{align-items:flex-start;flex-direction:column}.handoff-row{grid-template-columns:1fr}.handoff-row .handoff-remove{justify-self:start}.handoff-timeline li{grid-template-columns:1fr;gap:.3rem}}

@@ -1,0 +1,11 @@
+digraph G {
+ graph [rankdir=LR,bgcolor="white",pad=.4,nodesep=.5,ranksep=1,fontname="Microsoft JhengHei",label="第零層資料流程圖  Level-0 DFD",labelloc=t,fontsize=24];
+ node [fontname="Microsoft JhengHei",fontsize=15,style=filled,fillcolor="#f4f7f5",color="#435a50",penwidth=1.4,margin=".2,.12"]; edge [fontname="Microsoft JhengHei",fontsize=12,color="#536c60",fontcolor="#263c32",arrowsize=.75];
+ v [shape=box,label="一般使用者\n（系員、下一屆幹部）"]; m [shape=box,label="系學會成員\n（本屆、上屆）"]; a [shape=box,label="Supabase\n帳號驗證服務"];
+ p1 [shape=oval,fillcolor="#e7f3d5",label="1.0\n登入驗證"]; p2 [shape=oval,fillcolor="#e7f3d5",label="2.0\n活動與月曆管理"]; p3 [shape=oval,fillcolor="#e7f3d5",label="3.0\n公告管理"]; p4 [shape=oval,fillcolor="#e7f3d5",label="4.0\n交接資料管理"];
+ d1 [shape=cylinder,fillcolor="#edf2fb",label="D1 活動資料"]; d2 [shape=cylinder,fillcolor="#edf2fb",label="D2 公告資料"]; d3 [shape=cylinder,fillcolor="#edf2fb",label="D3 交接資料"];
+ m -> p1 [label="帳號、密碼"]; p1 -> m [label="登入結果"]; p1 -> a [label="驗證請求"]; a -> p1 [label="驗證結果"];
+ m -> p2 [label="活動新增、修改"]; p2 -> m [label="活動操作結果"]; v -> p2 [label="活動查詢"]; p2 -> v [label="日期、狀態"]; p2 -> d1 [label="寫入活動"]; d1 -> p2 [label="活動資料"];
+ m -> p3 [label="公告新增、修改、刪除"]; p3 -> m [label="公告操作結果"]; v -> p3 [label="公告查詢"]; p3 -> v [label="公告內容"]; p3 -> d2 [label="寫入、刪除公告"]; d2 -> p3 [label="公告資料"];
+ m -> p4 [label="交接草稿"]; p4 -> m [label="儲存結果"]; v -> p4 [label="職位／活動查詢"]; p4 -> v [label="便條紙、工作時程"]; p4 -> d3 [label="寫入交接"]; d3 -> p4 [label="交接資料"];
+}
